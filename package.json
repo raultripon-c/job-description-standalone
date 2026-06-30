@@ -1,0 +1,10 @@
+{
+  "name": "job-description-standalone",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 8083",
+    "check": "node --check scripts/app.js && node --check components/common.js && node --check pages/page-modules.js && node --check pages/job-description-versions.js"
+  }
+}
